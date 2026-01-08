@@ -28,8 +28,8 @@ Complete implementation of 10 technical challenges covering various backend deve
 
 ```bash
 # Clone repository
-git clone <repository-url>
-cd digivo-quest
+git clone https://github.com/farindra/d1g1vo-quest.git
+cd d1g1vo-quest
 
 # Install dependencies for each plan
 cd plan1-image-converter && npm install
