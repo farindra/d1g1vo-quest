@@ -1,0 +1,13 @@
+{
+  "name": "plan7-order-mongodb",
+  "version": "1.0.0",
+  "description": "MongoDB Order Collection Schema",
+  "main": "schema.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.3"
+  }
+}

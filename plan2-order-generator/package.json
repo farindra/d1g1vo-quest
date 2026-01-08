@@ -1,0 +1,14 @@
+{
+  "name": "plan2-order-generator",
+  "version": "1.0.0",
+  "description": "Order generator with unique codes",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "generate": "node src/generateOrders.js",
+    "test": "node src/test.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.6.5"
+  }
+}

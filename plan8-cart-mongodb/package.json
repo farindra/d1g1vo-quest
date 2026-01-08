@@ -1,0 +1,12 @@
+{
+  "name": "plan8-cart-mongodb",
+  "version": "1.0.0",
+  "description": "MongoDB Shopping Cart Collection Schema",
+  "main": "schema.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.3"
+  }
+}

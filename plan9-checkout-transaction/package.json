@@ -1,0 +1,14 @@
+{
+  "name": "plan9-checkout-transaction",
+  "version": "1.0.0",
+  "description": "MongoDB Transaction for Checkout Process",
+  "main": "src/checkoutService.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/test.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.3",
+    "express": "^4.18.2"
+  }
+}
